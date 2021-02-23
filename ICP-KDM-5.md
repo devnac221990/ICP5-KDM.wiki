@@ -34,7 +34,7 @@ Explanation:
 2) For this task we create spark context and spark session. We import the necessary libraries pyspark.sql, sc, sparksession builder.
 3) We execute the session   
 
-![Alt text](https://github.com/devnac221990/ICP5-KDM/blob/main/task%201/icp%205%20-%20screenshot%201.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP5-KDM/blob/main/Screenshots/task%201/icp%205%20-%20screenshot%201.JPG?raw=true)
 
 4) After we build the session we import pandas to read our files created using pandas dataframe. 
 import pandas as pd.
