@@ -291,15 +291,5 @@ doc = nlp(sentence)
 
 ![Alt text](https://github.com/devnac221990/ICP5-KDM/blob/main/Screenshots/task%202/part%203/cosine%20similarity%205.JPG?raw=true)
 
-
-
-
-
-19)
-
-
-
-
-
-
-When compared the result from ngram and simple text input without any text processing, 
+# Comparing the cosine similarity from different inputs using ngram, plain input text file and lemma
+When compared the result from ngram and simple text input without any text processing, the cosine similarity increases when applied in the bigram input text.
