@@ -66,7 +66,7 @@ pipeline.fit(df).transform(df).show(truncate=False)
 
 ![Alt text](https://github.com/devnac221990/ICP5-KDM/blob/main/Screenshots/task%201/icp%205%20task%201.12.JPG?raw=true)
 
-6)  Below, the minTF=1.0,minDF=1.0minTF=1.0,minDF=1.0 and vocabSize=20vocabSize=20, which is larger than the total number of terms. Therefore, all features (terms) will be kept.
+6)  Below in the code, the parameters minTF=1.0,minDF=1.0minTF=1.0,minDF=1.0 and vocabSize=20vocabSize=20 are set, which is larger than the total number of terms. Therefore, all features (terms) will be kept.
 
 Code:
 
@@ -128,7 +128,7 @@ Result:
 ![Alt text](https://github.com/devnac221990/ICP5-KDM/blob/main/Screenshots/task%201/task%201.14.JPG?raw=true)
 
 
-9) Step 9 - we create a spark session to apply the word2vec model on the document by creating a dataframe using spark create dataframe. After applying the word2vec model  we print the results showing the vector representation of the text in the document.
+9) Step 9 - we create a spark session to apply the word2vec model on the document by creating a dataframe using spark create dataframe. After applying the word2vec model we print the results showing the vector representation of the text in the document.
 
 Code:
 
